@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="100%" height="100%">
+  <defs>
+    <!-- Background glow & gradients -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="35%" stop-color="#F59E0B"/>
+      <stop offset="70%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#991B1B"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Left: Icon / Emblem -->
+  <g transform="translate(15, 12)">
+    <!-- Outer Shield / TV Screen -->
+    <rect x="0" y="0" width="115" height="115" rx="28" fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="2.5" filter="drop-shadow(0 8px 18px rgba(245, 158, 11, 0.25))"/>
+    
+    <!-- TV Antennas subtle -->
+    <path d="M42 20 L57 36 L72 20" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Inner Screen Glow -->
+    <rect x="14" y="34" width="87" height="64" rx="14" fill="#090E17" stroke="rgba(245, 158, 11, 0.3)" stroke-width="1.5"/>
+    
+    <!-- Play Icon with Streaming Waves -->
+    <polygon points="46,50 46,82 74,66" fill="url(#crimsonGrad)" stroke="url(#goldGrad)" stroke-width="1.5"/>
+    <path d="M78 54 A18 18 0 0 1 78 78" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M86 47 A28 28 0 0 1 86 85" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    
+    <!-- TV Stand Base -->
+    <path d="M45 103 L70 103" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right: Typography (RTL layout) -->
+  <g transform="translate(148, 0)">
+    <!-- Main Arabic Brand Name: أبو فهد -->
+    <text x="350" y="72" text-anchor="end" font-family="'Cairo', 'Readex Pro', 'Segoe UI', Tahoma, sans-serif" font-size="52" font-weight="900" fill="url(#goldGrad)" letter-spacing="-1" filter="drop-shadow(0 2px 8px rgba(0,0,0,0.4))">
+      أبو فهد
+    </text>
+    
+    <!-- IPTV Tag Badge -->
+    <rect x="30" y="32" width="76" height="30" rx="8" fill="url(#crimsonGrad)" stroke="url(#goldGrad)" stroke-width="1"/>
+    <text x="68" y="53" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#FFFFFF" letter-spacing="1">
+      IPTV
+    </text>
+
+    <!-- Subtitle / Tagline -->
+    <text x="350" y="104" text-anchor="end" font-family="'Readex Pro', 'Cairo', sans-serif" font-size="15" font-weight="600" fill="#94A3B8" letter-spacing="0.2">
+      عالم الترفيه والبث المباشر بلا حدود
+    </text>
+
+    <!-- 4K UHD Badge -->
+    <rect x="30" y="74" width="94" height="22" rx="6" fill="#1E293B" stroke="rgba(245, 158, 11, 0.4)" stroke-width="1"/>
+    <text x="77" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#F59E0B" letter-spacing="1.5">
+      4K ULTRA HD
+    </text>
+  </g>
+</svg>
