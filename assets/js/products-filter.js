@@ -1,5 +1,5 @@
 /**
- * متجر أبو فهد - محرك الفلاتر والترتيب التفاعلي لصفحة المنتجات
+ * متجر أبو خالد - محرك الفلاتر والترتيب التفاعلي لصفحة المنتجات
  * Interactive Filter, Sort, Server Track & Search for products.html
  */
 
@@ -183,6 +183,7 @@ function filterAndRenderProducts() {
         else if (currentServerFilter === '5') serverTitle = ' — اشتراك فولتشر';
         else if (currentServerFilter === '6') serverTitle = ' — اشتراك يلاشوت';
         else if (currentServerFilter === '7') serverTitle = ' — اشتراك الفا';
+        else if (currentServerFilter === '8') serverTitle = ' — اشتراك استرونج الذهبي';
         countHeader.textContent = `الاشتراكات المتاحة${serverTitle} (${items.length})`;
     }
 
@@ -191,7 +192,7 @@ function filterAndRenderProducts() {
             <div style="grid-column: 1 / -1; text-align:center; padding:60px 20px; background:var(--bg-card); border-radius:18px; border:1px dashed var(--border);">
                 <i class="fas fa-tv" style="font-size:48px; color:#F59E0B; margin-bottom:16px; opacity:0.6;"></i>
                 <h3 style="font-size:18px; color:var(--text); margin-bottom:8px;">لا توجد اشتراكات مطابقة للخيارات المحددة</h3>
-                <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:20px;">يمكنك إعادة ضبط الفلاتر لتصفح جميع باقات واشتراكات متجر أبو فهد</p>
+                <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:20px;">يمكنك إعادة ضبط الفلاتر لتصفح جميع باقات واشتراكات متجر أبو خالد</p>
                 <button type="button" onclick="currentServerFilter='all'; currentCategoryFilter='all'; currentMinPrice=0; currentMaxPrice=Infinity; currentDiscountOnly=false; updateServerTrackActive(); filterAndRenderProducts();" class="ez-toolbar-btn">
                     <i class="fas fa-redo"></i> عرض جميع الاشتراكات
                 </button>
@@ -240,7 +241,7 @@ function filterAndRenderProducts() {
                             <i class="fas fa-cart-plus"></i>
                             <span>أضف للسلة</span>
                         </button>
-                        <a href="https://wa.me/966549837821?text=${encodeURIComponent('طلب جديد من متجر أبو فهد 👋\nاسم المنتج: ' + p.name + '\nالسعر: ' + p.price.toFixed(2) + ' ر.س\nأود تأكيد الاشتراك والطلب')}" target="_blank" onclick="event.stopPropagation();" class="btn-creative-wa" title="طلب مباشر واتساب">
+                        <a href="https://wa.me/966547189721?text=${encodeURIComponent('طلب جديد من متجر أبو خالد 👋\nاسم المنتج: ' + p.name + '\nالسعر: ' + p.price.toFixed(2) + ' ر.س\nأود تأكيد الاشتراك والطلب')}" target="_blank" onclick="event.stopPropagation();" class="btn-creative-wa" title="طلب مباشر واتساب">
                             <i class="fab fa-whatsapp"></i>
                         </a>
                     </div>

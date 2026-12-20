@@ -1,19 +1,19 @@
 /**
- * متجر أبو فهد - المحرك البرمجي الأساسي
+ * متجر أبو خالد - المحرك البرمجي الأساسي
  * Store Core Engine: Theme, Navigation, Cart System, Instant Search & WhatsApp Checkout
- * Contact: +966549837821
+ * Contact: +966547189721
  */
 
 const ABU_FAHAD_CONFIG = {
-    storeName: "أبو فهد",
-    storePhone: "+966549837821",
-    storePhoneRaw: "966549837821",
+    storeName: "أبو خالد",
+    storePhone: "+966547189721",
+    storePhoneRaw: "966547189721",
     currency: "ر.س",
     storageCartKey: "abu_fahad_cart_v1",
     storageThemeKey: "ezz_store_theme"
 };
 
-// All 26 products catalog
+// All 30 products catalog
 window.ABU_FAHAD_PRODUCTS = [
   {
     "id": "alfa-1y-android",
@@ -352,6 +352,58 @@ window.ABU_FAHAD_PRODUCTS = [
     "oldPrice": null,
     "image": "storage/products/GQOZyLhPhbK9Z2Cji38ZfW8xVq36qOC0nExGXn2y.jpg",
     "url": "product/yalla-shoot-iptv-6-months-android-5ffd648df3.html"
+  },
+  {
+    "id": "strong-1m",
+    "name": "اشتراك استرونج الذهبي شهر",
+    "server": "اشتراك استرونج الذهبي",
+    "serverId": "8",
+    "category": "اجهزة الاندرويد",
+    "categoryId": "1",
+    "duration": "شهر واحد",
+    "price": 70.0,
+    "oldPrice": null,
+    "image": "assets/images/strong.jpg",
+    "url": "product/strong-gold-iptv-1-month.html"
+  },
+  {
+    "id": "strong-3m",
+    "name": "اشتراك استرونج الذهبي 3 شهور",
+    "server": "اشتراك استرونج الذهبي",
+    "serverId": "8",
+    "category": "اجهزة الاندرويد",
+    "categoryId": "1",
+    "duration": "3 أشهر",
+    "price": 110.0,
+    "oldPrice": null,
+    "image": "assets/images/strong.jpg",
+    "url": "product/strong-gold-iptv-3-months.html"
+  },
+  {
+    "id": "strong-6m",
+    "name": "اشتراك استرونج الذهبي 6 شهور",
+    "server": "اشتراك استرونج الذهبي",
+    "serverId": "8",
+    "category": "اجهزة الاندرويد",
+    "categoryId": "1",
+    "duration": "6 أشهر",
+    "price": 200.0,
+    "oldPrice": null,
+    "image": "assets/images/strong.jpg",
+    "url": "product/strong-gold-iptv-6-months.html"
+  },
+  {
+    "id": "strong-1y",
+    "name": "اشتراك استرونج الذهبي سنة كاملة",
+    "server": "اشتراك استرونج الذهبي",
+    "serverId": "8",
+    "category": "اجهزة الاندرويد",
+    "categoryId": "1",
+    "duration": "سنة كاملة",
+    "price": 350.0,
+    "oldPrice": null,
+    "image": "assets/images/strong.jpg",
+    "url": "product/strong-gold-iptv-1-year.html"
   }
 ];
 
@@ -545,7 +597,7 @@ function checkoutWhatsApp() {
     }
 
     let total = 0;
-    let msg = `طلب جديد من متجر أبو فهد 🛒👋\n---------------------------\n`;
+    let msg = `طلب جديد من متجر أبو خالد 🛒👋\n---------------------------\n`;
     cart.forEach((item, idx) => {
         const itemTotal = item.price * (item.qty || 1);
         total += itemTotal;

@@ -1,5 +1,5 @@
 /**
- * مساعد أبو فهد الذكي - ردود محلية فورية ودعم فني متكامل
+ * مساعد أبو خالد الذكي - ردود محلية فورية ودعم فني متكامل
  * Abu Fahad Offline Smart IPTV Assistant
  */
 
@@ -27,7 +27,7 @@ const ABU_FAHAD_AI = {
         },
         {
             keywords: ['سعر', 'اسعار', 'بكم', 'تكلفة', 'عروض'],
-            response: "💰 تبدأ أسعار الاشتراكات في متجر أبو فهد من <strong>35 ريال</strong> للشهر، والاشتراكات السنوية تبدأ من <strong>100 ريال</strong> وحتى 250 ريال لأعلى الباقات VIP. يمكنك مراجعة قسم الاشتراكات لاختيار الأنسب لك!"
+            response: "💰 تبدأ أسعار الاشتراكات في متجر أبو خالد من <strong>35 ريال</strong> للشهر، والاشتراكات السنوية تبدأ من <strong>100 ريال</strong> وحتى 250 ريال لأعلى الباقات VIP. يمكنك مراجعة قسم الاشتراكات لاختيار الأنسب لك!"
         },
         {
             keywords: ['تفعيل', 'كود', 'متى يوصل', 'طريقة'],
@@ -35,7 +35,7 @@ const ABU_FAHAD_AI = {
         }
     ],
 
-    defaultResponse: "مرحباً بك في متجر أبو فهد! يسعدني مساعدتك في اختيار أفضل اشتراك IPTV يناسب جهازك واحتياجاتك. كما يمكنك دائماً التحدث مباشرة مع فريق الدعم الفني عبر الواتساب على الرقم <strong>+966549837821</strong>."
+    defaultResponse: "مرحباً بك في متجر أبو خالد! يسعدني مساعدتك في اختيار أفضل اشتراك IPTV يناسب جهازك واحتياجاتك. كما يمكنك دائماً التحدث مباشرة مع فريق الدعم الفني عبر الواتساب على الرقم <strong>+966547189721</strong>."
 };
 
 function toggleEzzAiChat() {
@@ -59,7 +59,7 @@ function initAiAssistantWelcome() {
     if (!list || list.children.length > 0) return;
 
     appendAiMsg('bot', `
-        مرحباً بك في <strong>متجر أبو فهد</strong> 👋<br>
+        مرحباً بك في <strong>متجر أبو خالد</strong> 👋<br>
         أنا مساعدك الذكي، كيف أستطيع خدمتك اليوم؟
         <div style="display:flex; flex-wrap:wrap; gap:6px; margin-top:10px;">
             <button type="button" onclick="askAiChip('ما هو أفضل سيرفر للمباريات؟')" style="background:rgba(245,158,11,0.15); border:1px solid #F59E0B; color:var(--text); padding:4px 10px; border-radius:15px; font-size:12px; cursor:pointer;">⚽ أفضل سيرفر للمباريات</button>
@@ -119,7 +119,7 @@ function handleAiChatSubmit() {
     // Add WhatsApp direct button
     reply += `
         <div style="margin-top:10px; text-align:center;">
-            <a href="https://wa.me/966549837821?text=${encodeURIComponent('مرحباً متجر أبو فهد 👋 أود الاستفسار عن: ' + text)}" target="_blank" style="display:inline-flex; align-items:center; gap:6px; background:#25D366; color:#FFFFFF; text-decoration:none; padding:6px 14px; border-radius:20px; font-size:12px; font-weight:700;">
+            <a href="https://wa.me/966547189721?text=${encodeURIComponent('مرحباً متجر أبو خالد 👋 أود الاستفسار عن: ' + text)}" target="_blank" style="display:inline-flex; align-items:center; gap:6px; background:#25D366; color:#FFFFFF; text-decoration:none; padding:6px 14px; border-radius:20px; font-size:12px; font-weight:700;">
                 <i class="fab fa-whatsapp"></i> تواصل مع خدمة العملاء
             </a>
         </div>
